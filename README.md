@@ -6,65 +6,22 @@
   <img src="badges.svg" alt="Project badges">
 </div>
 
----
+### ✨ Features
 
-<details>
-  <summary><b>About PokéValue</b></summary>
+PokéValue helps you manage your Pokémon TCG collection with ease. Scan Pokémon cards using your camera or gallery, keep track of your collection, and explore card values in one place. Track market prices, monitor changes in your collection's total value, and discover useful statistics through the integrated Insights screen. With a range of customisation options, you can tailor the experience to your preferences.
 
-  PokéValue is a Pokémon TCG companion designed to help you scan cards, manage your collection, track market prices and explore useful collection insights.
+### 🎨 Design
 
-  Built for Android with a focus on Material 3 Expressive and a clean, modern interface.
-</details>
+The UI is built using **Material 3 Expressive** guidelines with Jetpack Compose. Designed with **Pixel aesthetics** as a priority, PokéValue features expressive animations, modern Android 16-inspired card layouts, and carefully crafted light, dark, and AMOLED themes.
 
-<details>
-  <summary><b>Features</b></summary>
+### 🩵 Acknowledgments
 
-  - **Card Scanner** – Scan Pokémon cards using your camera or gallery.
-  - **Collection Tracking** – Keep track of your Pokémon cards.
-  - **Market Prices** – Explore card prices and value changes.
-  - **Insights** – View collection statistics and trends.
-  - **Customisation** – Choose your preferred appearance and settings.
-</details>
+Special thanks to everyone who has contributed ideas, feedback, and inspiration to PokéValue. Development was assisted by **ChatGPT** and **Claude**.
 
-<details>
-  <summary><b>Design</b></summary>
+### ⚠️ Feedback
 
-  PokéValue follows Google's Material 3 Expressive design language, featuring:
+Found a bug or have a feature request? **Create a new issue (preferred)** through the [GitHub Issues](../../issues) page.
 
-  - Android 16-inspired card layouts
-  - Dynamic light and dark themes
-  - AMOLED-friendly dark theme
-  - Rounded typography
-  - Expressive navigation and animations
-</details>
+### ‼️ Disclaimer
 
-<details>
-  <summary><b>Technology</b></summary>
-
-  - Kotlin
-  - Jetpack Compose
-  - Material 3 Expressive
-  - Android SDK
-
-</details>
-
-<details>
-  <summary><b>Project Status</b></summary>
-
-  PokéValue is currently in development. Features and functionality are subject to change.
-
-</details>
-
-<details>
-  <summary><b>Credits</b></summary>
-
-  - Pokémon and Pokémon TCG are properties of their respective owners.
-  - Made with assistance from ChatGPT and Claude.
-
-</details>
-
----
-
-<div align="center">
-  <sub>PokéValue · Made for Pokémon TCG collectors</sub>
-</div>
+PokéValue is an unofficial fan-made Pokémon TCG companion and is not affiliated with, endorsed by, or sponsored by Nintendo, Game Freak, Creatures Inc., or The Pokémon Company. Card prices are provided for informational purposes only and may not reflect actual market values.
