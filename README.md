@@ -16,7 +16,7 @@ The UI is built using **Material 3 Expressive** guidelines with Jetpack Compose.
 
 ### 🩵 Acknowledgments
 
-Special thanks to everyone who has contributed ideas, feedback, and inspiration to PokéValue. Development was assisted by **ChatGPT** and **Claude**.
+Special thanks to everyone who has contributed ideas, feedback, and inspiration to PokéValue.
 
 ### ⚠️ Feedback
 
