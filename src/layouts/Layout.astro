@@ -1,0 +1,30 @@
+
+---
+import '@kyralabs/m3e-tokens/fonts-rond.css';
+import '@kyralabs/m3e-tokens/tokens.css';
+import '@kyralabs/m3e-tokens/theme.css';
+import '@kyralabs/m3e-css/index.css';
+import '@kyralabs/m3e-tokens/material-symbols.css';
+import '../styles/typography.css';
+import '../styles/global.css';
+interface Props {
+  title?: string;
+}
+
+const { title = 'PokeValue' } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#6750A4" />
+    <title>{title}</title>
+  </head>
+
+  <body>
+    <slot />
+  </body>
+</html>

@@ -1,0 +1,140 @@
+
+/* =========================================
+   PokeValue - Material 3 Expressive Typography
+   Typeface: Google Sans Flex Rounded
+   ========================================= */
+
+/* Font registration */
+@font-face {
+  font-family: 'Google Sans Flex Rounded';
+  src: url('../../node_modules/@kyralabs/m3e-tokens/fonts/google-sans-flex-rond-latin.woff2')
+       format('woff2');
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+/* Global typography */
+body,
+.type-display-large,
+.type-display-medium,
+.type-display-small,
+.type-headline-large,
+.type-headline-medium,
+.type-headline-small,
+.type-title-large,
+.type-title-medium,
+.type-title-small,
+.type-body-large,
+.type-body-medium,
+.type-body-small,
+.type-label-large,
+.type-label-medium,
+.type-label-small {
+  font-family: 'Google Sans Flex Rounded', sans-serif;
+  font-optical-sizing: auto;
+}
+
+/* Display */
+.type-display-large {
+  font-size: 57px;
+  line-height: 64px;
+  font-weight: 400;
+  letter-spacing: -0.25px;
+}
+
+.type-display-medium {
+  font-size: 45px;
+  line-height: 52px;
+  font-weight: 400;
+}
+
+.type-display-small {
+  font-size: 36px;
+  line-height: 44px;
+  font-weight: 400;
+}
+
+/* Headlines */
+.type-headline-large {
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 400;
+}
+
+.type-headline-medium {
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 400;
+}
+
+.type-headline-small {
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 400;
+}
+
+/* Titles */
+.type-title-large {
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 400;
+}
+
+.type-title-medium {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  letter-spacing: 0.15px;
+}
+
+.type-title-small {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  letter-spacing: 0.1px;
+}
+
+/* Body */
+.type-body-large {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+.type-body-medium {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0.25px;
+}
+
+.type-body-small {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  letter-spacing: 0.4px;
+}
+
+/* Labels */
+.type-label-large {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  letter-spacing: 0.1px;
+}
+
+.type-label-medium {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.type-label-small {
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
