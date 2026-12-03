@@ -1,43 +1,27 @@
-# Astro Starter Kit: Minimal
+<div align="center">
+  <img src="Main%20Banner.png" width="100%" alt="PokéValue">
 
-```sh
-npm create astro@latest -- --template minimal
-```
+  <p><b>Your Pokémon collection, valued.</b></p>
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+  <img src="badges.svg" alt="Project badges">
+</div>
 
-## 🚀 Project Structure
+### ✨ Features
 
-Inside of your Astro project, you'll see the following folders and files:
+PokéValue helps you manage your Pokémon TCG collection with ease. Scan Pokémon cards using your camera or gallery, keep track of your collection, and explore card values in one place. Track market prices, monitor changes in your collection's total value, and discover useful statistics through the integrated Insights screen. With a range of customisation options, you can tailor the experience to your preferences.
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+### 🎨 Design
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+The UI is built using **Material 3 Expressive** guidelines with Jetpack Compose. Designed with **Pixel aesthetics** as a priority, PokéValue features expressive animations, modern Android 16-inspired card layouts, and carefully crafted light, dark, and AMOLED themes.
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+### 🩵 Acknowledgments
 
-Any static assets, like images, can be placed in the `public/` directory.
+Special thanks to everyone who has contributed ideas, feedback, and inspiration to PokéValue.
 
-## 🧞 Commands
+### ⚠️ Feedback
 
-All commands are run from the root of the project, from a terminal:
+Found a bug or have a feature request? **Create a new issue (preferred)** through the [GitHub Issues](../../issues) page.
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+### ‼️ Disclaimer
 
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+PokéValue is an unofficial fan-made Pokémon TCG companion and is not affiliated with, endorsed by, or sponsored by Nintendo, Game Freak, Creatures Inc., or The Pokémon Company. Card prices are provided for informational purposes only and may not reflect actual market values.
