@@ -5,7 +5,13 @@
 
   <img src="badges.svg" alt="Project badges">
 </div>
+## 🌐 Website
 
+Visit **PokeValue** online:
+
+[**lowestm3e.github.io/PokeValue**](https://lowestm3e.github.io/PokeValue/)
+
+The website is hosted using **GitHub Pages** and automatically updates when changes are pushed to the `main` branch.
 ### ✨ Features
 
 PokéValue helps you manage your Pokémon TCG collection with ease. Scan Pokémon cards using your camera or gallery, keep track of your collection, and explore card values in one place. Track market prices, monitor changes in your collection's total value, and discover useful statistics through the integrated Insights screen. With a range of customisation options, you can tailor the experience to your preferences.
