@@ -7,8 +7,7 @@
 /* Font registration */
 @font-face {
   font-family: 'Google Sans Flex Rounded';
-  src: url('../../node_modules/@kyralabs/m3e-tokens/fonts/google-sans-flex-rond-latin.woff2')
-       format('woff2');
+  src: url('/PokeValue-Web/fonts/GoogleSansFlex.ttf') format('truetype');
   font-style: normal;
   font-weight: 100 1000;
   font-display: swap;
@@ -16,6 +15,10 @@
 
 /* Global typography */
 body,
+button,
+input,
+textarea,
+select,
 .type-display-large,
 .type-display-medium,
 .type-display-small,
@@ -33,6 +36,7 @@ body,
 .type-label-small {
   font-family: 'Google Sans Flex Rounded', sans-serif;
   font-optical-sizing: auto;
+  font-variation-settings: 'ROND' 100;
 }
 
 /* Display */
