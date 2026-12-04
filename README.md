@@ -1,5 +1,3 @@
-# PokéValue
-
 <div align="center">
 
   <img src="Web%20Banner.svg" width="100%" alt="PokéValue">
