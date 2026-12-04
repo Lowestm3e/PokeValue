@@ -1,25 +1,100 @@
+
 ---
 import Layout from '../layouts/Layout.astro';
 import '../pages/index.css';
 ---
+<script>
+  import '@kyralabs/m3e-elements/ripple.js';
+  import '@kyralabs/m3e-elements/linear-progress.js';
+  import '@kyralabs/m3e-elements/split-button.js';
+  import '@kyralabs/m3e-elements/menu.js';
+  import '@kyralabs/m3e-elements/loading-indicator.js';
+  import '@kyralabs/m3e-elements/slider.js';
+
+  const links: Record<string, string> = {
+    android: 'https://github.com/Lowestm3e/PokeValue-Android/releases',
+    code: 'https://github.com/Lowestm3e/PokeValue-Android',
+    'web-code': 'https://github.com/Lowestm3e/PokeValue-Web'
+  };
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const splitButton = document.querySelector('m3e-split-button');
+    const menu = document.querySelector('m3e-menu');
+
+    splitButton?.addEventListener('press', () => {
+      window.location.href = links.android;
+    });
+
+    menu?.addEventListener('action', (event: Event) => {
+      const selectedEvent = event as CustomEvent;
+      const url = links[selectedEvent.detail?.value];
+
+      if (url) {
+        window.location.href = url;
+      }
+    });
+  });
+</script>
 
 <Layout title="PokeValue">
   <main>
     <header class="m3e-top-app-bar">
-	<div class="m3e-top-app-bar__navigation">
-		<a href="/">
-		<img src={`${import.meta.env.BASE_URL}logo.svg`} alt="PokeValue Logo" class="m3e-top-app-bar__logo" />
-		</a>
-	</div>
-      
-     
-    <div class="m3e-top-app-bar__actions">
-    <button class="m3e-icon-button m3e-icon-button--standard" aria-label="bug_report" onclick="window.location.href='https://github.com/Lowestm3e/PokeValue/issues'">
-      <span class="m3e-icon">bug_report</span>
-    </button>
-  </div >
+      <div class="m3e-top-app-bar__navigation">
+        <a href="/">
+          <img src="/PokeValue/logo.svg" alt="PokeValue Logo" class="m3e-top-app-bar__logo" />
+        </a>
+      </div>
+
+      <div class="m3e-top-app-bar__actions">
+        <button class="m3e-icon-button m3e-icon-button--standard" aria-label="bug_report" onclick="window.location.href='https://github.com/Lowestm3e/PokeValue-Android/issues'">
+          <span class="m3e-icon">bug_report</span>
+        </button>
+      </div>
     </header>
-    <h1> More than just tracking</h1>
-  
+
+    <h1>PokeValue</h1>
+    <h2>More than just tracking</h2>
+
+    <m3e-split-button
+      label="Download PokeValue"
+      icon="download"
+      variant="filled"
+      menu-label="More Options">
+
+      <m3e-menu>
+        <m3e-menu-item value="code">
+          View Android Code
+        </m3e-menu-item>
+
+        <m3e-menu-item value="web-code">
+          View Web Code
+        </m3e-menu-item>
+      </m3e-menu>
+    </m3e-split-button>
+
+<h3> What is PokeValue?</h3>
+<p> PokeValue is a simple app that allows you to track your Pokémon GO stats and progress. </p>
+<button
+  type="button"
+  class="m3e-button m3e-button--filled"
+  onclick="window.location.href='https://github.com/Lowestm3e/PokeValue-Android/blob/main/About.md'"
+>
+  <span class="m3e-icon">info</span>
+  Learn More
+  </button>
+  <h3> Our Mission </h3>
+  <p> When we first thought of creating PokevValue, our goal was to make a simple and effective app that would help the user track all their cards in an snapshot.</p>
+  <button
+  type="button"
+  class="m3e-button m3e-button--filled"
+  onclick="window.location.href='https://github.com/Lowestm3e/PokeValue-Android/blob/main/Mission.md'"
+>
+  <span class="m3e-icon">help</span>
+ Learn more about our Mission
+ </button>
+ <h3> What Makes Us Different? </h3>
+ <p> There are so many things that make us unique. To start we care about the user, we always strive to provide the best experience possible. Even if it is the smallest things we want to make it fast and reliable. Second of all unlike other apps, we search every selling service, and make sure you always get the best price possible.</p>
+<h3> Why Android?</h3>
+<p> We chose Android because of its flexibility, customisation, and powerful ecosystem. It gives us the freedom to create a native experience, experiment with new ideas, and make full use of Material 3 Expressive to deliver an app that feels modern, familiar, and enjoyable to use.</p>
   </main>
 </Layout>

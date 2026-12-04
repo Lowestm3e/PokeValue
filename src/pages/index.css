@@ -1,3 +1,33 @@
+
+/* PokeValue - Google Sans Flex Typography */
+@import '@kyralabs/m3e-css/linear-progress.css';
+@import '@kyralabs/m3e-css/button.css';
+@import '@kyralabs/m3e-css/split-button.css';
+@import '@kyralabs/m3e-css/loading-indicator.css';
+@font-face {
+  font-family: 'Google Sans Flex';
+  src: url('/PokeValue/fonts/GoogleSansFlex.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+  @import '@kyralabs/m3e-css/icon-button.css';
+}
+
+/* Main font */
+body,
+h1,
+h2,
+p,
+button,
+input,
+textarea,
+select {
+  font-family: 'Google Sans Flex', sans-serif;
+  font-variation-settings: 'ROND' 100;
+  font-optical-sizing: auto;
+}
+
+/* Banner */
 .banner {
   display: flex;
   justify-content: center;
@@ -10,9 +40,81 @@
   height: auto;
 }
 
+/* Headings */
 h1 {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-}   
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  font-size: 80px;
+}
+
+h2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  font-size: 56px;
+}
+h3 {
+  display: flex;
+  justify-content: left;
+  align-items: left;
+  width: 100%;
+  font-size: 32px;
+}
+p {
+  display: flex;
+  justify-content: left;
+  align-items: left;
+  width: 100%;
+  font-size: 24px;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  margin: 0 auto;
+  font-size: 24px;
+}
+.button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+.m3e-button-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+m3e-split-button {
+  display: flex;
+  justify-content: center;
+  margin: 24px auto;
+  width: fit-content;
+}
+
+/* Centre the slider */
+m3e-slider {
+  display: block;
+  width: 80%;
+  margin: 24px auto;
+}
+m3e-button {
+    display:flex;
+    justify-content: left;
+    margin: 24px auto;
+    width: fit-content ;
+}
+
+m3e-icon {
+  display:flex;
+  justify-content: center;
+  margin: 26px auto;
+  width: fit-content ;
+}
