@@ -1,45 +1,63 @@
- <div align="center">
-  <img src="Main%20Banner.png" width="100%" alt="PokéValue">
+# PokéValue
 
-  <p><b>Your Pokémon collection, valued.</b></p>
+<div align="center">
+
+  <img src="Web%20Banner.svg" width="100%" alt="PokéValue">
+
+  **Your Pokémon collection, valued.**
 
   <img src="badges.svg" alt="Project badges">
-</div>
 
----
+</div>
 
 ## 🌐 Website
 
 Visit **PokéValue** online:
 
-[**lowestm3e.github.io/PokeValue**](https://lowestm3e.github.io/PokeValue/)
+[https://lowestm3e.github.io/PokeValue-Web/](https://lowestm3e.github.io/PokeValue-Web/)
 
-Hosted using **GitHub Pages**, the website automatically updates whenever changes are pushed to the `main` branch.
+## ✨ About
 
-### ✨ Features
+PokéValue is a Pokémon card collection tracking website designed to help collectors keep track of their collections and their estimated value.
 
-PokéValue helps you manage your Pokémon TCG collection with ease. Scan Pokémon cards using your camera or gallery, keep track of your collection, and explore card values in one place.
+The project aims to provide a clean, modern and intuitive experience, with a focus on simplicity and Material 3 Expressive design.
 
-Track market prices, monitor changes in your collection's total value, and discover useful statistics through the integrated Insights screen. With a range of customisation options, you can tailor the experience to your preferences.
+## 🎨 Design
 
-### 🎨 Design
+PokéValue uses **Material 3 Expressive for Web**, with a dark theme and Google Sans Flex Rounded typography.
 
-The UI is built using **Material 3 Expressive** guidelines with Jetpack Compose.
+Design inspiration includes:
 
-Designed with **Pixel aesthetics** as a priority, PokéValue features expressive animations, modern Android 16-inspired card layouts, and carefully crafted light, dark, and AMOLED themes.
+- Vivimusi PixelPlayer
+- Weathermaster
+- Gradient Weather
 
-### 🩵 Acknowledgments
+The project is currently in its design and development phase.
 
-Special thanks to everyone who has contributed ideas, feedback, and inspiration to PokéValue.
+## 🛠️ Built With
 
-### ⚠️ Feedback
+- [Astro](https://astro.build/)
+- HTML
+- CSS
+- JavaScript
+- [Material 3 Expressive for Web](https://github.com/KyraLabs)
 
-Found a bug or have a feature request? **Creating a new issue is preferred.**
+## 📁 Project
 
-Visit the [GitHub Issues](../../issues) page to report problems or suggest improvements.
+This repository contains the **PokéValue website only**.
 
-### ‼️ Disclaimer
+The Android application is maintained separately in its own repository.
 
-PokéValue is an unofficial fan-made Pokémon TCG companion and is not affiliated with, endorsed by, or sponsored by Nintendo, Game Freak, Creatures Inc., or The Pokémon Company.
+## 📄 License
 
-Card prices are provided for informational purposes only and may not reflect actual market values.
+This project is licensed under the MIT License.
+
+Forks and unofficial copies of this project are not supported.
+
+---
+
+<div align="center">
+
+  **Made with ❤️ by Lowestm3e**
+
+</div>
