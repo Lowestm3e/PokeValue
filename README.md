@@ -4,8 +4,6 @@
 
   **Your Pokémon collection, valued.**
 
-  <img src="badges.svg" alt="Project badges">
-
 </div>
 
 ## 🌐 Website
