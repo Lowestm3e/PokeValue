@@ -28,6 +28,7 @@ import '../pages/index.css';
       window.location.href = links.android;
     });
 
+    // Download menu actions
     menu?.addEventListener('action', (event: Event) => {
       const selectedEvent = event as CustomEvent;
       const url = links[selectedEvent.detail?.value];
@@ -59,6 +60,16 @@ import '../pages/index.css';
     <!-- Top app bar -->
     <header class="m3e-top-app-bar">
       <div class="m3e-top-app-bar__navigation">
+        <button
+          type="button"
+          id="navigation-toggle"
+          class="m3e-icon-button m3e-icon-button--standard"
+          aria-label="Expand navigation"
+          aria-expanded="false"
+        >
+          <span class="m3e-icon" aria-hidden="true">menu</span>
+        </button>
+
         <a href="/PokeValue-Web/">
           <img src="/PokeValue-Web/logo.svg" alt="PokeValue Logo">
         </a>
@@ -82,7 +93,6 @@ import '../pages/index.css';
         >
           <span class="m3e-icon">info</span>
         </button>
-      
       </div>
     </header>
 
@@ -119,7 +129,7 @@ import '../pages/index.css';
     <button
       type="button"
       class="m3e-button m3e-button--filled"
-      onclick="window.location.href='https://github.com/Lowestm3e/PokeValue-Android/blob/main/About.md'"
+      onclick="window.location.href='https://github.com/Lowestm3e/PokeValue-Android/blob/main/WhatisPokevalue.md'"
     >
       <span class="m3e-icon">help</span>
       Learn More
@@ -165,61 +175,34 @@ import '../pages/index.css';
       familiar, and enjoyable to use.
     </p>
 
-    <!-- About button -->
-    <div style="display: flex; justify-content: center; margin: 24px 0;">
-      <button
-        type="button"
-        class="m3e-button m3e-button--tonal"
-        onclick="window.location.href='/PokeValue-Web/about'"
-      >
-        <span class="m3e-icon">info</span>
-        About PokeValue
-      </button>
-    </div>
-  </main>
 
+  </main>
 
 <!-- Footer -->
 <footer class="site-footer">
   <div class="footer-content">
 
-    <!-- Brand -->
     <div class="footer-brand">
-      <h2>PokeValue</h2>
+      <a href="/PokeValue-Web/" class="footer-logo">
+        <img src="/PokeValue-Web/logo.svg" alt="PokeValue">
+      </a>
       <p>Your Pokémon collection, valued.</p>
     </div>
 
-    <!-- Footer navigation -->
     <nav class="footer-links" aria-label="Footer navigation">
-      <h3>Explore</h3>
-
-      <a href="/PokeValue-Web/"
-         class="m3e-button m3e-button--text m3e-button--size-m">
-        Home
-      </a>
-
-      <a href="/PokeValue-Web/about"
-         class="m3e-button m3e-button--text m3e-button--size-m">
-        About
-      </a>
-
-      <a href="https://github.com/Lowestm3e/PokeValue-Android"
-         class="m3e-button m3e-button--text m3e-button--size-m">
-        GitHub
-      </a>
+      <a href="/PokeValue-Web/">Home</a>
+      <a href="/PokeValue-Web/mission">Our Mission</a>
+      <a href="/PokeValue-Web/about">About</a>
+      <a href="https://github.com/Lowestm3e/PokeValue-Web">GitHub</a>
     </nav>
 
   </div>
 
-  <hr class="m3e-divider">
-
-  <!-- Copyright -->
   <div class="footer-bottom">
-    <p>Copyright © 2026 PokeValue. All rights reserved.</p>
+    <p>© 2026 PokeValue. All rights reserved.</p>
     <p>Made with care for Pokémon collectors.</p>
   </div>
 </footer>
-
 
   <!-- Snackbar -->
   <m3e-snackbar-host id="pokevalue-snackbar"></m3e-snackbar-host>

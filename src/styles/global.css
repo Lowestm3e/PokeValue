@@ -1,6 +1,5 @@
 @import '../../public/m3e.css';
 @import './typography.css';
-@import '../styles/global.css';
 body {
   background-color: #5f1a1a;
   color: #ffffff;

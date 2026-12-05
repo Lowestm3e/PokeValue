@@ -4,14 +4,25 @@ import '@kyralabs/m3e-tokens/fonts-rond.css';
 import '@kyralabs/m3e-tokens/tokens.css';
 import '@kyralabs/m3e-tokens/theme.css';
 import '@kyralabs/m3e-css/index.css';
+import '@kyralabs/m3e-css/wide-navigation-rail.css';
 import '@kyralabs/m3e-tokens/material-symbols.css';
+
 import '../styles/typography.css';
 import '../styles/global.css';
+
 interface Props {
   title?: string;
 }
 
 const { title = 'PokeValue' } = Astro.props;
+
+const currentPath = Astro.url.pathname;
+
+const selectedPage = currentPath.includes('/mission')
+  ? 'mission'
+  : currentPath.includes('/about')
+    ? 'about'
+    : 'home';
 ---
 
 <!doctype html>
@@ -25,6 +36,126 @@ const { title = 'PokeValue' } = Astro.props;
   </head>
 
   <body>
-    <slot />
+    <div class="app-layout">
+
+      <!-- M3E Wide Navigation Rail -->
+      <m3e-wide-navigation-rail
+        id="pokevalue-navigation"
+        label="Main navigation"
+        selected={selectedPage}
+      >
+        <m3e-navigation-item
+          value="home"
+          icon="home"
+          href="/PokeValue-Web/"
+        >
+          Home
+        </m3e-navigation-item>
+
+        <m3e-navigation-item
+          value="mission"
+          icon="flag"
+          href="/PokeValue-Web/mission"
+        >
+          Mission
+        </m3e-navigation-item>
+
+        <m3e-navigation-item
+          value="about"
+          icon="info"
+          href="/PokeValue-Web/about"
+        >
+          About
+        </m3e-navigation-item>
+      </m3e-wide-navigation-rail>
+
+      <!-- Main page content -->
+      <div class="page-content">
+        <slot />
+      </div>
+
+    </div>
+
+    <!-- Navigation behaviour -->
+    <script>
+      import '@kyralabs/m3e-elements/wide-navigation-rail.js';
+
+      const rail = document.querySelector<
+        HTMLElement & { toggle: () => void }
+      >('#pokevalue-navigation');
+
+      const menu = document.querySelector<HTMLButtonElement>(
+        '#navigation-toggle'
+      );
+
+      menu?.addEventListener('click', () => {
+        rail?.toggle();
+      });
+
+      rail?.addEventListener('expanded-change', (event: Event) => {
+        const { expanded } = (event as CustomEvent<{ expanded: boolean }>).detail;
+
+        menu?.setAttribute('aria-expanded', String(expanded));
+
+        menu?.setAttribute(
+          'aria-label',
+          expanded ? 'Collapse navigation' : 'Expand navigation'
+        );
+
+        const icon = menu?.querySelector('.m3e-icon');
+
+        if (icon) {
+          icon.textContent = expanded ? 'menu_open' : 'menu';
+        }
+      });
+    </script>
   </body>
 </html>
+
+<style>
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .app-layout {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+  }
+
+  m3e-wide-navigation-rail {
+    flex: 0 0 auto;
+  }
+
+  .page-content {
+    flex: 1 1 0;
+    width: 0;
+    min-width: 0;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    overflow-x: clip;
+  }
+
+  .page-content > .m3e-top-app-bar {
+    display: flex;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    box-sizing: border-box;
+  }
+</style>

@@ -1,0 +1,430 @@
+
+/* =========================================
+   PokeValue - Mission Page
+   Material 3 Expressive
+   Google Sans Flex Rounded
+   ========================================= */
+
+/* Font registration */
+@font-face {
+  font-family: 'Google Sans Flex';
+  src: url('/PokeValue-Web/fonts/GoogleSansFlex.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+/* =========================================
+   Global Typography
+   ========================================= */
+
+body,
+h1, h2, h3, h4, h5, h6,
+p, a, button, input, textarea, select, li, span {
+  font-family: 'Google Sans Flex', sans-serif;
+  font-optical-sizing: auto;
+  font-variation-settings: 'ROND' 100;
+}
+
+.m3e-icon {
+  font-family: 'Material Symbols Rounded' !important;
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+main {
+  width: 100%;
+}
+
+/* =========================================
+   Top App Bar
+   ========================================= */
+
+.m3e-top-app-bar {
+  display: flex;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.m3e-top-app-bar__navigation {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.m3e-top-app-bar__navigation img {
+  display: block;
+  width: auto;
+  max-height: 42px;
+}
+
+.m3e-top-app-bar__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* =========================================
+   Mission Content
+   ========================================= */
+
+.mission-page {
+  width: min(calc(100% - 40px), 850px);
+  margin: 0 auto;
+  padding: 32px 0 48px;
+  text-align: center;
+}
+
+/* Main heading */
+.mission-page h1 {
+  margin: 16px 0 28px;
+  font-size: clamp(38px, 6vw, 56px);
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+}
+
+/* Secondary headings */
+.mission-page h2 {
+  margin: 32px 0 20px;
+  font-size: 40px;
+  font-weight: 650;
+  line-height: 1.2;
+  text-align: center;
+}
+
+/* Smaller headings */
+.mission-page h3,
+.mission-page h4,
+.mission-page h5,
+.mission-page h6 {
+  text-align: center;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.mission-page h3 {
+  margin-top: 36px;
+  margin-bottom: 16px;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.mission-page h4 {
+  margin-top: 28px;
+  margin-bottom: 12px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.mission-page h5 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 550;
+}
+
+.mission-page h6 {
+  margin-top: 16px;
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 550;
+}
+
+/* Paragraphs */
+.mission-page p {
+  max-width: 720px;
+  margin: 0 auto 20px;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.75;
+  text-align: center;
+  white-space: pre-line;
+  color: var(--m3e-sys-color-on-surface-variant);
+}
+
+/* Lists */
+.mission-page ul,
+.mission-page ol {
+  display: inline-block;
+  margin: 12px auto 24px;
+  padding-left: 28px;
+  text-align: left;
+}
+
+.mission-page li {
+  margin-bottom: 8px;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* Mission buttons */
+.mission-page m3e-button,
+.mission-page .m3e-button {
+  display: inline-flex;
+  margin: 12px auto;
+}
+
+/* =========================================
+   Links
+   ========================================= */
+
+a {
+  color: var(--m3e-sys-color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   Tables
+   ========================================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: center;
+}
+
+/* =========================================
+   Button Groups
+   ========================================= */
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px;
+  margin: 24px auto;
+}
+
+.button-group .m3e-button {
+  margin: 0;
+  border-radius: 4px;
+}
+
+.button-group .m3e-button:first-child {
+  border-radius: 24px 4px 4px 24px;
+}
+
+.button-group .m3e-button:last-child {
+  border-radius: 4px 24px 24px 4px;
+}
+
+/* =========================================
+   Footer
+   ========================================= */
+
+.site-footer {
+  width: 100%;
+  margin-top: 48px;
+  padding: 40px 6% 24px;
+  background: var(--m3e-sys-color-surface);
+  border-top: 1px solid var(--m3e-sys-color-outline-variant);
+}
+
+/* Footer main layout */
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 32px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Brand */
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+  text-align: left;
+}
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer-logo img {
+  display: block;
+  width: auto;
+  height: 36px;
+}
+
+.footer-brand h2 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.footer-brand p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--m3e-sys-color-on-surface-variant);
+}
+
+/* Footer navigation */
+.footer-links {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 28px;
+  min-width: 0;
+}
+
+.footer-links h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 650;
+}
+
+.footer-links a {
+  width: fit-content;
+  color: var(--m3e-sys-color-on-surface-variant);
+  font-size: 14px;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.footer-links a:hover {
+  color: var(--m3e-sys-color-primary);
+}
+
+/* Footer divider */
+.site-footer .m3e-divider {
+  width: 100%;
+  margin: 28px 0 20px;
+  border: 0;
+  border-top: 1px solid var(--m3e-sys-color-outline-variant);
+}
+
+/* Footer copyright */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 32px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--m3e-sys-color-outline-variant);
+  text-align: left;
+}
+
+.footer-bottom p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--m3e-sys-color-on-surface-variant);
+}
+
+/* =========================================
+   Mobile Layout
+   ========================================= */
+
+@media (max-width: 600px) {
+  .mission-page {
+    width: calc(100% - 36px);
+    padding: 24px 0 32px;
+  }
+
+  .mission-page h1 {
+    font-size: 40px;
+  }
+
+  .mission-page h2 {
+    font-size: 32px;
+  }
+
+  .mission-page h3 {
+    font-size: 26px;
+  }
+
+  .mission-page h4 {
+    font-size: 21px;
+  }
+
+  .mission-page h5 {
+    font-size: 18px;
+  }
+
+  .mission-page h6 {
+    font-size: 15px;
+  }
+
+  .mission-page p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .mission-page li {
+    font-size: 16px;
+  }
+
+  .button-group {
+    gap: 6px;
+  }
+
+  .button-group .m3e-button {
+    border-radius: 24px;
+  }
+
+  .site-footer {
+    margin-top: 32px;
+    padding: 32px 24px 24px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+  }
+
+  .footer-brand {
+    align-items: flex-start;
+  }
+
+  .footer-links {
+    justify-content: flex-start;
+    gap: 16px 24px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 24px;
+    text-align: left;
+  }
+}

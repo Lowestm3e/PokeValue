@@ -63,7 +63,7 @@ import '../pages/about.css';
         <!-- Report an issue -->
         <button
           type="button"
-          class="m3e-icon-button m3e-icon-button--standard m3e-icon-button--size-m"
+          class="m3e-icon-button m3e-icon-button--standard m3e-icon-button--size-s"
           aria-label="Report an issue"
           onclick="window.location.href='https://github.com/Lowestm3e/PokeValue-Android/issues'"
         >
@@ -73,7 +73,7 @@ import '../pages/about.css';
         <!-- Return to home -->
         <button
           type="button"
-          class="m3e-icon-button m3e-icon-button--standard m3e-icon-button--size-m"
+          class="m3e-icon-button m3e-icon-button--standard m3e-icon-button--size-s"
           aria-label="Go back to home"
           onclick="window.location.href='/PokeValue-Web/'"
         >
@@ -84,7 +84,7 @@ import '../pages/about.css';
         <button
           type="button"
           id="open-info-dialog"
-          class="m3e-icon-button m3e-icon-button--standard m3e-icon-button--size-m"
+          class="m3e-icon-button m3e-icon-button--standard m3e-icon-button--size-s"
           aria-label="Open information dialog"
         >
           <span class="m3e-icon" aria-hidden="true">favorite</span>
@@ -225,7 +225,7 @@ import '../pages/about.css';
         <button
           type="button"
           class="m3e-button m3e-button--filled"
-          onclick="window.open('https://github.com/Lowestm3e/PokeValue-Web', '_blank')"
+          onclick="window.open('https://github.com/Lowestm3e/PokeValue-Web/blob/main/About.md', '_blank')"
         >
           <span class="m3e-icon" aria-hidden="true">open_in_new</span>
           View in GitHub
@@ -233,15 +233,41 @@ import '../pages/about.css';
       </div>
     </section>
 
+    <!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-content">
+
+    <div class="footer-brand">
+      <a href="/PokeValue-Web/" class="footer-logo">
+        <img src="/PokeValue-Web/logo.svg" alt="PokeValue">
+      </a>
+      <p>Your Pokémon collection, valued.</p>
+    </div>
+
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="/PokeValue-Web/">Home</a>
+      <a href="/PokeValue-Web/mission">Our Mission</a>
+      <a href="/PokeValue-Web/about">About</a>
+      <a href="https://github.com/Lowestm3e/PokeValue-Web">GitHub</a>
+    </nav>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 PokeValue. All rights reserved.</p>
+    <p>Made with care for Pokémon collectors.</p>
+  </div>
+</footer>
+
     <!-- Development snackbar -->
     <m3e-snackbar-host id="pokevalue-snackbar"></m3e-snackbar-host>
   </main>
 
   <!-- Information dialog -->
-  <m3e-dialog
-    id="info-dialog"
-    headline="A Quick Message"
-    icon="info"
+<m3e-dialog
+  id="info-dialog"
+  headline="A Quick Message"
+  icon="favorite"
   >
     This website is made for a school project, where we have to make a website using HTML and CSS. So I thought since I love Material 3 Expressive, why not make a 
     website with it? And this is the result. Expect the Android App and more soon :)
