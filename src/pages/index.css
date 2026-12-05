@@ -8,6 +8,9 @@
 @import '@kyralabs/m3e-css/button.css';
 @import '@kyralabs/m3e-css/split-button.css';
 @import '@kyralabs/m3e-css/loading-indicator.css';
+@import '@kyralabs/m3e-css/snackbar.css';
+@import '@kyralabs/m3e-css/surface.css';
+@import '@kyralabs/m3e-css/divider.css';
 
 /* Font registration */
 @font-face {
@@ -66,19 +69,23 @@ h2 {
 }
 
 h3 {
-  display: flex;
-  justify-content: flex-start;
-  align-items: center;
-  width: 100%;
+  display: block;
+  width: 85%;
+  max-width: 1100px;
+  margin: 32px auto 16px;
   font-size: 32px;
+  text-align: left;
 }
 
+/* Paragraphs */
 p {
-  display: flex;
-  justify-content: flex-start;
-  align-items: center;
-  width: 100%;
+  display: block;
+  width: 85%;
+  max-width: 1100px;
+  margin: 0 auto 24px;
   font-size: 24px;
+  line-height: 1.6;
+  text-align: left;
 }
 
 /* Buttons */
@@ -135,4 +142,169 @@ m3e-icon {
   justify-content: center;
   margin: 26px auto;
   width: fit-content;
+}
+
+/* =========================================
+   Footer
+   ========================================= */
+
+.site-footer {
+  margin-top: 40px;
+  padding: 32px 24px 20px;
+  background: var(--m3e-sys-color-surface-container);
+  border-radius: 24px 24px 0 0;
+}
+
+/* Footer content */
+.footer-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  flex-wrap: wrap;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Brand */
+.footer-brand {
+  text-align: left;
+}
+
+.footer-brand h2 {
+  font-size: 26px;
+  margin: 0 0 8px;
+}
+
+.footer-brand p {
+  color: var(--m3e-sys-color-on-surface-variant);
+  font-size: 14px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* Footer navigation */
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.footer-links h3 {
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+.footer-links a {
+  width: fit-content;
+  color: var(--m3e-sys-color-primary);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Divider */
+.site-footer .m3e-divider {
+  margin: 28px auto 20px;
+  max-width: 900px;
+}
+
+/* Copyright */
+.footer-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  margin-top: 16px;
+  text-align: center;
+}
+
+.footer-bottom p {
+  width: auto;
+  margin: 0;
+  color: var(--m3e-sys-color-on-surface-variant);
+  font-size: 13px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .site-footer {
+    padding: 28px 20px 20px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    text-align: center;
+  }
+
+  .footer-brand {
+    text-align: center;
+  }
+
+  .footer-brand p {
+    white-space: normal;
+  }
+
+  .footer-links {
+    align-items: center;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+/* =========================================
+   Learn More Buttons
+   ========================================= */
+
+.learn-more-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  margin: 16px auto 32px;
+}
+
+/* =========================================
+   Other Buttons
+   ========================================= */
+
+.other-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px auto;
+}
+/* =========================================
+   Learn More and Content Buttons
+   ========================================= */
+
+main > button,
+main .m3e-button,
+main m3e-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  margin: 24px auto;
+}
+
+/* Button containers */
+main .button-container,
+main .m3e-button-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px auto;
 }

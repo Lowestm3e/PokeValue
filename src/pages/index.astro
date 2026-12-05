@@ -3,6 +3,7 @@
 import Layout from '../layouts/Layout.astro';
 import '../pages/index.css';
 ---
+
 <script>
   import '@kyralabs/m3e-elements/ripple.js';
   import '@kyralabs/m3e-elements/linear-progress.js';
@@ -10,6 +11,7 @@ import '../pages/index.css';
   import '@kyralabs/m3e-elements/menu.js';
   import '@kyralabs/m3e-elements/loading-indicator.js';
   import '@kyralabs/m3e-elements/slider.js';
+  import '@kyralabs/m3e-elements/snackbar-host.js';
 
   const links: Record<string, string> = {
     android: 'https://github.com/Lowestm3e/PokeValue-Android/releases',
@@ -18,6 +20,7 @@ import '../pages/index.css';
   };
 
   document.addEventListener('DOMContentLoaded', () => {
+    // Download split button
     const splitButton = document.querySelector('m3e-split-button');
     const menu = document.querySelector('m3e-menu');
 
@@ -33,34 +36,67 @@ import '../pages/index.css';
         window.location.href = url;
       }
     });
+
+    // Automatic development snackbar
+    const snackbar = document.querySelector('#pokevalue-snackbar') as
+      | (HTMLElement & {
+          showSnackbar: (options: {
+            message: string;
+            duration: string;
+          }) => void;
+        })
+      | null;
+
+    snackbar?.showSnackbar({
+      message: 'This website is still in development. Please report any issues you find!',
+      duration: 'short'
+    });
   });
 </script>
 
 <Layout title="PokeValue">
   <main>
+    <!-- Top app bar -->
     <header class="m3e-top-app-bar">
       <div class="m3e-top-app-bar__navigation">
-        <a href="/">
+        <a href="/PokeValue-Web/">
           <img src="/PokeValue-Web/logo.svg" alt="PokeValue Logo">
         </a>
       </div>
 
       <div class="m3e-top-app-bar__actions">
-        <button class="m3e-icon-button m3e-icon-button--standard" aria-label="bug_report" onclick="window.location.href='https://github.com/Lowestm3e/PokeValue-Android/issues'">
+        <button
+          type="button"
+          class="m3e-icon-button m3e-icon-button--standard"
+          aria-label="Report an issue"
+          onclick="window.location.href='https://github.com/Lowestm3e/PokeValue-Android/issues'"
+        >
           <span class="m3e-icon">bug_report</span>
         </button>
+
+        <button
+          type="button"
+          class="m3e-icon-button m3e-icon-button--standard"
+          aria-label="Check out the about page"
+          onclick="window.location.href='/PokeValue-Web/about'"
+        >
+          <span class="m3e-icon">info</span>
+        </button>
+      
       </div>
     </header>
 
+    <!-- Hero -->
     <h1>PokeValue</h1>
     <h2>More than just tracking</h2>
 
+    <!-- Download button -->
     <m3e-split-button
       label="Download PokeValue"
       icon="download"
       variant="filled"
-      menu-label="More Options">
-
+      menu-label="More Options"
+    >
       <m3e-menu>
         <m3e-menu-item value="code">
           View Android Code
@@ -72,29 +108,119 @@ import '../pages/index.css';
       </m3e-menu>
     </m3e-split-button>
 
-<h3> What is PokeValue?</h3>
-<p> PokeValue is a simple app that allows you to track your Pokémon GO stats and progress. </p>
-<button
-  type="button"
-  class="m3e-button m3e-button--filled"
-  onclick="window.location.href='https://github.com/Lowestm3e/PokeValue-Android/blob/main/About.md'"
->
-  <span class="m3e-icon">info</span>
-  Learn More
-  </button>
-  <h3> Our Mission </h3>
-  <p> When we first thought of creating PokevValue, our goal was to make a simple and effective app that would help the user track all their cards in an snapshot.</p>
-  <button
-  type="button"
-  class="m3e-button m3e-button--filled"
-  onclick="window.location.href='https://github.com/Lowestm3e/PokeValue-Android/blob/main/Mission.md'"
->
-  <span class="m3e-icon">help</span>
- Learn more about our Mission
- </button>
- <h3> What Makes Us Different? </h3>
- <p> There are so many things that make us unique. To start we care about the user, we always strive to provide the best experience possible. Even if it is the smallest things we want to make it fast and reliable. Second of all unlike other apps, we search every selling service, and make sure you always get the best price possible.</p>
-<h3> Why Android?</h3>
-<p> We chose Android because of its flexibility, customisation, and powerful ecosystem. It gives us the freedom to create a native experience, experiment with new ideas, and make full use of Material 3 Expressive to deliver an app that feels modern, familiar, and enjoyable to use.</p>
+    <!-- What is PokeValue? -->
+    <h3>What is PokeValue?</h3>
+
+    <p>
+      PokeValue is an app that allows you to track your Pokémon card
+      collection and its value.
+    </p>
+
+    <button
+      type="button"
+      class="m3e-button m3e-button--filled"
+      onclick="window.location.href='https://github.com/Lowestm3e/PokeValue-Android/blob/main/About.md'"
+    >
+      <span class="m3e-icon">help</span>
+      Learn More
+    </button>
+
+    <!-- Our Mission -->
+    <h3>Our Mission</h3>
+
+    <p>
+      When we first thought of creating PokeValue, our goal was to make
+      a simple and effective app that would help users track their cards
+      and understand their collection at a glance.
+    </p>
+
+    <button
+      type="button"
+      class="m3e-button m3e-button--filled"
+      onclick="window.location.href='https://github.com/Lowestm3e/PokeValue-Android/blob/main/Mission.md'"
+    >
+      <span class="m3e-icon">help</span>
+      Learn more about the Mission
+    </button>
+
+    <!-- What Makes Us Different? -->
+    <h3>What Makes Us Different?</h3>
+
+    <p>
+      There are many things that make PokeValue unique. We care about
+      our users and always strive to provide the best experience possible.
+      Even the smallest details matter to us. We want PokeValue to be
+      fast, reliable and easy to use. Our goal is to help users find
+      competitive prices across different selling platforms.
+    </p>
+
+    <!-- Why Android? -->
+    <h3>Why Android?</h3>
+
+    <p>
+      We chose Android because of its flexibility, customisation, and
+      powerful ecosystem. It gives us the freedom to create a native
+      experience, experiment with new ideas, and make full use of
+      Material 3 Expressive to deliver an experience that feels modern,
+      familiar, and enjoyable to use.
+    </p>
+
+    <!-- About button -->
+    <div style="display: flex; justify-content: center; margin: 24px 0;">
+      <button
+        type="button"
+        class="m3e-button m3e-button--tonal"
+        onclick="window.location.href='/PokeValue-Web/about'"
+      >
+        <span class="m3e-icon">info</span>
+        About PokeValue
+      </button>
+    </div>
   </main>
+
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-content">
+
+    <!-- Brand -->
+    <div class="footer-brand">
+      <h2>PokeValue</h2>
+      <p>Your Pokémon collection, valued.</p>
+    </div>
+
+    <!-- Footer navigation -->
+    <nav class="footer-links" aria-label="Footer navigation">
+      <h3>Explore</h3>
+
+      <a href="/PokeValue-Web/"
+         class="m3e-button m3e-button--text m3e-button--size-m">
+        Home
+      </a>
+
+      <a href="/PokeValue-Web/about"
+         class="m3e-button m3e-button--text m3e-button--size-m">
+        About
+      </a>
+
+      <a href="https://github.com/Lowestm3e/PokeValue-Android"
+         class="m3e-button m3e-button--text m3e-button--size-m">
+        GitHub
+      </a>
+    </nav>
+
+  </div>
+
+  <hr class="m3e-divider">
+
+  <!-- Copyright -->
+  <div class="footer-bottom">
+    <p>Copyright © 2026 PokeValue. All rights reserved.</p>
+    <p>Made with care for Pokémon collectors.</p>
+  </div>
+</footer>
+
+
+  <!-- Snackbar -->
+  <m3e-snackbar-host id="pokevalue-snackbar"></m3e-snackbar-host>
 </Layout>
