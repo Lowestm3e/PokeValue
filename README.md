@@ -3,7 +3,7 @@
 
 <img src="Web%20Banner.svg" width="100%" alt="PokéValue">
 
-  **Your Pokémon collection, valued.**
+**Your Pokémon collection, valued.**
 
 </div>
 
@@ -23,13 +23,13 @@ The project aims to provide a clean, modern and intuitive experience, with a foc
 
 PokéValue uses **Material 3 Expressive for Web**, with a dark theme and Google Sans Flex Rounded typography.
 
-Design inspiration includes:
+## 🌱 Beginner-Friendly Development
 
-- Vivimusi PixelPlayer
-- Weathermaster
-- Gradient Weather
+PokéValue is developed as a beginner-friendly project, providing an opportunity to learn and explore web development.
 
-The project is currently in its design and development phase.
+The project is built with a focus on understanding the technologies involved, experimenting with new ideas and gradually improving development skills.
+
+The codebase is intended to remain approachable and understandable, making it easier to learn from the development process.
 
 ## 🛠️ Built With
 
@@ -55,6 +55,6 @@ Forks and unofficial copies of this project are not supported.
 
 <div align="center">
 
-  **Made with ❤️ by Lowestm3e**
+**Made with ❤️ by Lowestm3e**
 
 </div>
